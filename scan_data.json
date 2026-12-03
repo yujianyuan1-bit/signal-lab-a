@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "engine_version": "2.0.0",
-  "generated_utc": "2026-11-18T11:38:15+00:00",
-  "asof": "2026-11-18",
+  "generated_utc": "2026-12-03T12:54:43+00:00",
+  "asof": "2026-12-03",
   "source": {
     "name": "东财 / 腾讯 / 新浪日期验证备用源盘后快照 + 逐日归档（详见provenance；非官方历史库）",
     "url": "https://github.com/guidebee/china-stock-data",
@@ -10223,6 +10223,18 @@
         "CY": 1411
       },
       "reasons": []
+    },
+    {
+      "date": "2026-12-03",
+      "passed": false,
+      "n": 5217,
+      "board_counts": {
+        "KC": 616,
+        "CY": 1411
+      },
+      "reasons": [
+        "交易日缺档/未校验的工作日间隔：2026-11-19,2026-11-20,2026-11-23,2026-11-24"
+      ]
     }
   ],
   "groups": [
@@ -10233,30 +10245,9 @@
       "members_total": null,
       "membership_source": null,
       "health": [
-        "20个连续有效历史观测不足"
+        "交易日缺档/未校验的工作日间隔：2026-11-19,2026-11-20,2026-11-23,2026-11-24"
       ],
-      "stats": {
-        "n": 1411,
-        "members_n": 1411,
-        "matched_raw": 1411,
-        "outlier_count": 0,
-        "outlier_symbols": [],
-        "outlier_share": 0.0,
-        "breadth2": 0.08859,
-        "breadth_up": 0.23175,
-        "leader7": 0.01701,
-        "leader_count": 24,
-        "leader_amount_share": 0.06545,
-        "amount": 341433093431.0,
-        "eq_return": -1.13401,
-        "median_return": -0.0,
-        "p90_return": 0.0,
-        "p10_return": -0.0,
-        "coverage": 1.0,
-        "amount_ratio5": null
-      },
-      "status": "WARMUP",
-      "raw_healthy": true
+      "status": "BLOCKED"
     },
     {
       "id": "KC",
@@ -10265,30 +10256,9 @@
       "members_total": null,
       "membership_source": null,
       "health": [
-        "20个连续有效历史观测不足"
+        "交易日缺档/未校验的工作日间隔：2026-11-19,2026-11-20,2026-11-23,2026-11-24"
       ],
-      "stats": {
-        "n": 615,
-        "members_n": 615,
-        "matched_raw": 615,
-        "outlier_count": 0,
-        "outlier_symbols": [],
-        "outlier_share": 0.0,
-        "breadth2": 0.10894,
-        "breadth_up": 0.23577,
-        "leader7": 0.02114,
-        "leader_count": 13,
-        "leader_amount_share": 0.11,
-        "amount": 219447847746.0,
-        "eq_return": -1.19619,
-        "median_return": -0.0,
-        "p90_return": 2.09624,
-        "p10_return": -3.89356,
-        "coverage": 1.0,
-        "amount_ratio5": null
-      },
-      "status": "WARMUP",
-      "raw_healthy": true
+      "status": "BLOCKED"
     }
   ],
   "daily_groups": {
@@ -106709,6 +106679,30 @@
         "status": "WARMUP",
         "raw_healthy": true
       }
+    ],
+    "2026-12-03": [
+      {
+        "id": "CY",
+        "name": "创业板全板",
+        "kind": "风格池",
+        "members_total": null,
+        "membership_source": null,
+        "health": [
+          "交易日缺档/未校验的工作日间隔：2026-11-19,2026-11-20,2026-11-23,2026-11-24"
+        ],
+        "status": "BLOCKED"
+      },
+      {
+        "id": "KC",
+        "name": "科创板全板",
+        "kind": "风格池",
+        "members_total": null,
+        "membership_source": null,
+        "health": [
+          "交易日缺档/未校验的工作日间隔：2026-11-19,2026-11-20,2026-11-23,2026-11-24"
+        ],
+        "status": "BLOCKED"
+      }
     ]
   },
   "series": {
@@ -116922,6 +116916,16 @@
         "leader7": 0.01701,
         "amount_ratio5": null,
         "eq_return": -1.13401
+      },
+      {
+        "date": "2026-12-03",
+        "status": "BLOCKED",
+        "stage": null,
+        "score": null,
+        "breadth2": null,
+        "leader7": null,
+        "amount_ratio5": null,
+        "eq_return": null
       }
     ],
     "KC": [
@@ -127134,6 +127138,16 @@
         "leader7": 0.02114,
         "amount_ratio5": null,
         "eq_return": -1.19619
+      },
+      {
+        "date": "2026-12-03",
+        "status": "BLOCKED",
+        "stage": null,
+        "score": null,
+        "breadth2": null,
+        "leader7": null,
+        "amount_ratio5": null,
+        "eq_return": null
       }
     ]
   },
