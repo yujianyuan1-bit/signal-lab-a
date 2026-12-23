@@ -1,110 +1,110 @@
 {
-  "sz399006": {
-    "source": "TDX official unadjusted daily archive; turnover yuan",
-    "url": "https://www.tdx.com.cn/products/data/data/vipdoc/szlday.zip",
-    "archive_identity": [
-      "\"6b2a490a-105b7422\"",
-      "Tue, 22 Dec 2026 09:55:22 GMT",
-      274428962
-    ],
-    "member_sha256": "53e199752eed21f2314f575749509ae5faedefbad35a3febba0c4e7b20db241d",
-    "price_divisor": 100,
-    "last_date": "2026-12-22"
-  },
-  "sz159770": {
-    "source": "TDX official unadjusted daily archive; turnover yuan",
-    "url": "https://www.tdx.com.cn/products/data/data/vipdoc/szlday.zip",
-    "archive_identity": [
-      "\"6b2a490a-105b7422\"",
-      "Tue, 22 Dec 2026 09:55:22 GMT",
-      274428962
-    ],
-    "member_sha256": "9874c470086db404a43d54b4560061c9b75fb2ff7ed58ffebdf6c7042ed6096a",
-    "price_divisor": 1000,
-    "last_date": "2026-12-22"
-  },
-  "sz399363": {
-    "source": "TDX official unadjusted daily archive; turnover yuan",
-    "url": "https://www.tdx.com.cn/products/data/data/vipdoc/szlday.zip",
-    "archive_identity": [
-      "\"6b2a490a-105b7422\"",
-      "Tue, 22 Dec 2026 09:55:22 GMT",
-      274428962
-    ],
-    "member_sha256": "1e971f390acd160220c0037fd9b885c056fa96d93c94e8a379c144eb0f7cee17",
-    "price_divisor": 100,
-    "last_date": "2026-12-22"
-  },
-  "sz159732": {
-    "source": "TDX official unadjusted daily archive; turnover yuan",
-    "url": "https://www.tdx.com.cn/products/data/data/vipdoc/szlday.zip",
-    "archive_identity": [
-      "\"6b2a490a-105b7422\"",
-      "Tue, 22 Dec 2026 09:55:22 GMT",
-      274428962
-    ],
-    "member_sha256": "189ebb360286080e863582962e981a99fb9148429e988458afe5dbf566aa435a",
-    "price_divisor": 1000,
-    "last_date": "2026-12-22"
-  },
   "sh000001": {
     "source": "TDX official unadjusted daily archive; turnover yuan",
     "url": "https://www.tdx.com.cn/products/data/data/vipdoc/shlday.zip",
     "archive_identity": [
-      "\"6b2a41eb-e05be62\"",
-      "Tue, 22 Dec 2026 09:24:59 GMT",
-      235257442
+      "\"6b2b9376-e06e4d5\"",
+      "Wed, 23 Dec 2026 09:25:10 GMT",
+      235332821
     ],
-    "member_sha256": "25584166c9b9a284640cb494499d1f80a7415d5ee5b52e2f0d7cda59ae5787ad",
+    "member_sha256": "33cd5a116b007ae4d304597caf0c92349a26d583c403a1d6570d593643af355b",
     "price_divisor": 100,
-    "last_date": "2026-12-22"
+    "last_date": "2026-12-23"
   },
   "sh000688": {
     "source": "TDX official unadjusted daily archive; turnover yuan",
     "url": "https://www.tdx.com.cn/products/data/data/vipdoc/shlday.zip",
     "archive_identity": [
-      "\"6b2a41eb-e05be62\"",
-      "Tue, 22 Dec 2026 09:24:59 GMT",
-      235257442
+      "\"6b2b9376-e06e4d5\"",
+      "Wed, 23 Dec 2026 09:25:10 GMT",
+      235332821
     ],
-    "member_sha256": "66fca1a0c8a6e4350175cbc766bfe608a7ad8f3271d4bef3e2bbe0c6192a309b",
+    "member_sha256": "c7c2c51188444349afd86d67bc9a8176c45c473edfd567fae06926fd8146d1ae",
     "price_divisor": 100,
-    "last_date": "2026-12-22"
+    "last_date": "2026-12-23"
   },
   "sh515880": {
     "source": "TDX official unadjusted daily archive; turnover yuan",
     "url": "https://www.tdx.com.cn/products/data/data/vipdoc/shlday.zip",
     "archive_identity": [
-      "\"6b2a41eb-e05be62\"",
-      "Tue, 22 Dec 2026 09:24:59 GMT",
-      235257442
+      "\"6b2b9376-e06e4d5\"",
+      "Wed, 23 Dec 2026 09:25:10 GMT",
+      235332821
     ],
-    "member_sha256": "ed392a0710b531027f134f9fcc672cd1a18be41b1269b0b7aec9dbcb06cb24aa",
+    "member_sha256": "7f65056672ff1e8941fda69641e9cf204b5517c6996047205ef5d7ef6d22aa55",
     "price_divisor": 1000,
-    "last_date": "2026-12-22"
+    "last_date": "2026-12-23"
   },
   "sh512480": {
     "source": "TDX official unadjusted daily archive; turnover yuan",
     "url": "https://www.tdx.com.cn/products/data/data/vipdoc/shlday.zip",
     "archive_identity": [
-      "\"6b2a41eb-e05be62\"",
-      "Tue, 22 Dec 2026 09:24:59 GMT",
-      235257442
+      "\"6b2b9376-e06e4d5\"",
+      "Wed, 23 Dec 2026 09:25:10 GMT",
+      235332821
     ],
-    "member_sha256": "fd62b97c385ba5af86f94f042e8197f872a6adf4d949537d95c4091fa274756c",
+    "member_sha256": "5acbbd5c24ba2d5377b111dd0463c604992652791788544419e61e9df2c265b5",
     "price_divisor": 1000,
-    "last_date": "2026-12-22"
+    "last_date": "2026-12-23"
   },
   "sh516510": {
     "source": "TDX official unadjusted daily archive; turnover yuan",
     "url": "https://www.tdx.com.cn/products/data/data/vipdoc/shlday.zip",
     "archive_identity": [
-      "\"6b2a41eb-e05be62\"",
-      "Tue, 22 Dec 2026 09:24:59 GMT",
-      235257442
+      "\"6b2b9376-e06e4d5\"",
+      "Wed, 23 Dec 2026 09:25:10 GMT",
+      235332821
     ],
-    "member_sha256": "79afbfcdb7434ccef371372bca47377a2960b2a1c72d06d3fa38f5afd3de71fe",
+    "member_sha256": "38ab65e2ffe9509b539d6b065baef41c8bef0653a33489cb31405e0e42307819",
     "price_divisor": 1000,
-    "last_date": "2026-12-22"
+    "last_date": "2026-12-23"
+  },
+  "sz399006": {
+    "source": "TDX official unadjusted daily archive; turnover yuan",
+    "url": "https://www.tdx.com.cn/products/data/data/vipdoc/szlday.zip",
+    "archive_identity": [
+      "\"6b2b9a97-105ccf72\"",
+      "Wed, 23 Dec 2026 09:55:35 GMT",
+      274517874
+    ],
+    "member_sha256": "b842a725e928067ab5666c7d9e25634a4355369e1b16c2bda107060de965d092",
+    "price_divisor": 100,
+    "last_date": "2026-12-23"
+  },
+  "sz159770": {
+    "source": "TDX official unadjusted daily archive; turnover yuan",
+    "url": "https://www.tdx.com.cn/products/data/data/vipdoc/szlday.zip",
+    "archive_identity": [
+      "\"6b2b9a97-105ccf72\"",
+      "Wed, 23 Dec 2026 09:55:35 GMT",
+      274517874
+    ],
+    "member_sha256": "9f33aee3cf3b71f30c2503e3ff749e145bb16310d34ac87bc391781e29445905",
+    "price_divisor": 1000,
+    "last_date": "2026-12-23"
+  },
+  "sz399363": {
+    "source": "TDX official unadjusted daily archive; turnover yuan",
+    "url": "https://www.tdx.com.cn/products/data/data/vipdoc/szlday.zip",
+    "archive_identity": [
+      "\"6b2b9a97-105ccf72\"",
+      "Wed, 23 Dec 2026 09:55:35 GMT",
+      274517874
+    ],
+    "member_sha256": "4150d9e9b3fa59eabf53c07866b236c39dea454e585a427686e44744ce962973",
+    "price_divisor": 100,
+    "last_date": "2026-12-23"
+  },
+  "sz159732": {
+    "source": "TDX official unadjusted daily archive; turnover yuan",
+    "url": "https://www.tdx.com.cn/products/data/data/vipdoc/szlday.zip",
+    "archive_identity": [
+      "\"6b2b9a97-105ccf72\"",
+      "Wed, 23 Dec 2026 09:55:35 GMT",
+      274517874
+    ],
+    "member_sha256": "c2d118b304908660f217b0add8db8ea97e34fcf7e3eefc8ac08b53e4e0cd1600",
+    "price_divisor": 1000,
+    "last_date": "2026-12-23"
   }
 }
